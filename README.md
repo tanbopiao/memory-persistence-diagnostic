@@ -1,5 +1,7 @@
 # 记忆存活性体检包 / Memory Persistence Diagnostic
 
+[中文](README.md) | English
+
 给你的 AI 工作环境做一次**只读体检**：哪些目录会随沙箱销毁、哪些能活过重启、
 记忆文件落在哪里、出口网络通不通、配额给了多少。
 
